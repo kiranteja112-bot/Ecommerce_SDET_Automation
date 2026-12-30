@@ -71,7 +71,7 @@ public class LaunchBrowserTest extends BaseClass {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage(driver);
     	 login.enterSignupName("TejaTest");
-    	 login.enterSignupEmail("kt10000@gmail.com");
+    	 login.enterSignupEmail("kt100980@gmail.com");
     	 login.clickSignUp();
     	 
     	 login.selectDay("10");
@@ -86,7 +86,7 @@ public class LaunchBrowserTest extends BaseClass {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage(driver);
     	 login.enterSignupName("TejaTest");
-    	 login.enterSignupEmail("eja_test_20261229@gmail.com");
+    	 login.enterSignupEmail("eja_test_20861229@gmail.com");
     	 login.clickSignUp();
     	 
     	 boolean status = login.isAccountInfoHeadingDisplayed();
@@ -100,7 +100,7 @@ public class LaunchBrowserTest extends BaseClass {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage (driver);
     	 login.enterSignupName("TejaTest");
-    	 login.enterSignupEmail("john.1999999@gmail.com");
+    	 login.enterSignupEmail("john.19977699@gmail.com");
     	 login.clickSignUp();
     	 
     	 login.selectTitleMr();
