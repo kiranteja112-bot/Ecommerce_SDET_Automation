@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Test output
+test-output/
+
+# Screenshots
+screenshots/
