@@ -13,7 +13,7 @@ import utilities.ScreenshotListener;
 @Listeners(ScreenshotListener.class)
 public class LaunchBrowserTest extends BaseClass {
 
-    @Test (enabled=false)
+    @Test 
     public void verifyHomePageLogo() {
 
         HomePage home = new HomePage(driver);
@@ -25,7 +25,7 @@ public class LaunchBrowserTest extends BaseClass {
         Assert.assertTrue(logoStatus, "Home page logo is not displayed");
 
     }
-    @Test (enabled =false)
+    @Test 
      public void VerifyLogin() {
      LoginPage login = new LoginPage(driver);
      driver.get("https://automationexercise.com/login");
@@ -39,7 +39,7 @@ public class LaunchBrowserTest extends BaseClass {
      Assert.assertTrue(status, "Login failed");
      
     }
-     @Test (enabled =false)
+     @Test
      public void VerifyLogout() {
     	 driver.get("https://automationexercise.com/login");
      LoginPage login = new LoginPage(driver);
@@ -51,7 +51,7 @@ public class LaunchBrowserTest extends BaseClass {
      login.clickLogout();
      System.out.println("Logged out successfully");
      }
-     @Test (enabled =false)
+     @Test 
       public void VerifyInvalidLogin() {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage(driver);
@@ -66,7 +66,7 @@ public class LaunchBrowserTest extends BaseClass {
     	 
      }
      
-     @Test (enabled=false)
+     @Test 
       public void VerifySignup() {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage(driver);
@@ -81,7 +81,7 @@ public class LaunchBrowserTest extends BaseClass {
     	 
     	 
      }
-     @Test (enabled=false)
+     @Test 
       public void VerifyAccountInfo() {
     	 driver.get("https://automationexercise.com/login");
     	 LoginPage login = new LoginPage(driver);
@@ -305,13 +305,9 @@ public class LaunchBrowserTest extends BaseClass {
          Assert.assertTrue(products.isOrderPlacedDisplayed());
     }
          
-         @Test
-         public void verifyScreenshotCapture() {
-
-             Assert.fail("Intentional failure to test screenshot capture");
-
+         
          
          
       
  
-}   }
+}   
